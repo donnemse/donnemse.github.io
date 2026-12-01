@@ -12,8 +12,8 @@
   {% if page.app %}
   <nav>
     {% if page.langs %}
-    <a href="{{ '/' | append: page.app | append: '/' | relative_url }}"><span lang="ko">{{ page.app_name }} 지원</span><span lang="en">{{ page.app_name }} Support</span></a>
-    <a href="{{ '/' | append: page.app | append: '/privacy/' | relative_url }}"><span lang="ko">개인정보 처리방침</span><span lang="en">Privacy Policy</span></a>
+    <a href="{{ '/' | append: page.app | append: '/' | relative_url }}"><span lang="ko">{{ page.app_name }} 지원</span><span lang="en">{{ page.app_name }} Support</span><span lang="zh-Hans">{{ page.app_name }} 支持</span><span lang="ja">{{ page.app_name }} サポート</span></a>
+    <a href="{{ '/' | append: page.app | append: '/privacy/' | relative_url }}"><span lang="ko">개인정보 처리방침</span><span lang="en">Privacy Policy</span><span lang="zh-Hans">隐私政策</span><span lang="ja">プライバシーポリシー</span></a>
     {% else %}
     <a href="{{ '/' | append: page.app | append: '/' | relative_url }}">{{ page.app_name }} 지원</a>
     <a href="{{ '/' | append: page.app | append: '/privacy/' | relative_url }}">개인정보 처리방침</a>
@@ -30,7 +30,7 @@
 {{ content }}
 </main>
 <footer>
-  {% if page.langs %}<span lang="ko">문의</span><span lang="en">Contact</span>{% else %}문의{% endif %}: <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+  {% if page.langs %}<span lang="ko">문의</span><span lang="en">Contact</span><span lang="zh-Hans">联系方式</span><span lang="ja">お問い合わせ</span>{% else %}문의{% endif %}: <a href="mailto:{{ site.email }}">{{ site.email }}</a>
 </footer>
 {% if page.langs %}
 <script>
