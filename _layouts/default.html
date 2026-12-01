@@ -35,7 +35,7 @@
 {% if page.langs %}
 <script>
 // One language at a time. Without this script every language is shown, one after another.
-// Order: ?lang=, the last choice on this browser, the browser's languages, then English.
+// Order: ?lang=, the last choice on this browser, then the page's first language (English).
 (function () {
   var langs = {{ page.langs | jsonify }};
   function match(tag) {
@@ -48,10 +48,7 @@
   }
   function stored() { try { return localStorage.getItem('lang'); } catch (e) { return null; } }
   function initial() {
-    var found = match(new URLSearchParams(location.search).get('lang')) || match(stored());
-    var wanted = navigator.languages || [navigator.language];
-    for (var i = 0; !found && i < wanted.length; i++) found = match(wanted[i]);
-    return found || match('en') || langs[0];
+    return match(new URLSearchParams(location.search).get('lang')) || match(stored()) || langs[0];
   }
   function show(lang) {
     document.documentElement.lang = lang;
