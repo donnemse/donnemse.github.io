@@ -11,16 +11,65 @@
   <a href="{{ '/' | relative_url }}">{{ site.title }}</a>
   {% if page.app %}
   <nav>
+    {% if page.langs %}
+    <a href="{{ '/' | append: page.app | append: '/' | relative_url }}"><span lang="ko">{{ page.app_name }} 지원</span><span lang="en">{{ page.app_name }} Support</span></a>
+    <a href="{{ '/' | append: page.app | append: '/privacy/' | relative_url }}"><span lang="ko">개인정보 처리방침</span><span lang="en">Privacy Policy</span></a>
+    {% else %}
     <a href="{{ '/' | append: page.app | append: '/' | relative_url }}">{{ page.app_name }} 지원</a>
     <a href="{{ '/' | append: page.app | append: '/privacy/' | relative_url }}">개인정보 처리방침</a>
+    {% endif %}
   </nav>
+  {% endif %}
+  {% if page.langs %}
+  <div class="langs" role="group" aria-label="Language" hidden>
+    {% for l in page.langs %}<button type="button" data-lang="{{ l }}">{% case l %}{% when 'ko' %}한국어{% when 'en' %}English{% when 'zh-Hans' %}简体中文{% when 'ja' %}日本語{% else %}{{ l }}{% endcase %}</button>{% endfor %}
+  </div>
   {% endif %}
 </header>
 <main>
 {{ content }}
 </main>
 <footer>
-  문의: <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+  {% if page.langs %}<span lang="ko">문의</span><span lang="en">Contact</span>{% else %}문의{% endif %}: <a href="mailto:{{ site.email }}">{{ site.email }}</a>
 </footer>
+{% if page.langs %}
+<script>
+// One language at a time. Without this script every language is shown, one after another.
+// Order: ?lang=, the last choice on this browser, the browser's languages, then English.
+(function () {
+  var langs = {{ page.langs | jsonify }};
+  function match(tag) {
+    tag = (tag || '').toLowerCase();
+    for (var i = 0; i < langs.length; i++) {
+      var l = langs[i].toLowerCase();
+      if (tag === l || tag.indexOf(l + '-') === 0) return langs[i];
+    }
+    return null;
+  }
+  function stored() { try { return localStorage.getItem('lang'); } catch (e) { return null; } }
+  function initial() {
+    var found = match(new URLSearchParams(location.search).get('lang')) || match(stored());
+    var wanted = navigator.languages || [navigator.language];
+    for (var i = 0; !found && i < wanted.length; i++) found = match(wanted[i]);
+    return found || match('en') || langs[0];
+  }
+  function show(lang) {
+    document.documentElement.lang = lang;
+    document.querySelectorAll('body [lang]').forEach(function (el) { el.hidden = el.lang !== lang; });
+    document.querySelectorAll('.langs button').forEach(function (b) {
+      b.setAttribute('aria-pressed', b.dataset.lang === lang);
+    });
+  }
+  document.querySelectorAll('.langs button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      try { localStorage.setItem('lang', b.dataset.lang); } catch (e) {}
+      show(b.dataset.lang);
+    });
+  });
+  document.querySelector('.langs').hidden = false;
+  show(initial());
+})();
+</script>
+{% endif %}
 </body>
 </html>

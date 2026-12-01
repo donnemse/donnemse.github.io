@@ -2,9 +2,10 @@
 title: 지원
 app: shotpath
 app_name: Shotpath Golf
+langs: [ko, en]
 ---
 
-[English](#shotpath-golf-support)
+<div lang="ko" markdown="1">
 
 # Shotpath Golf
 
@@ -43,7 +44,9 @@ Pro 화면의 '구매 복원'을 누르면 같은 Apple 계정으로 구매한 P
 
 [nowonjh@gmail.com](mailto:nowonjh@gmail.com)
 
----
+</div>
+
+<div lang="en" markdown="1">
 
 # Shotpath Golf Support
 
@@ -81,3 +84,5 @@ A saved shot reopens the original video in Photos. If Photos access is turned of
 ## Contact
 
 [nowonjh@gmail.com](mailto:nowonjh@gmail.com)
+
+</div>

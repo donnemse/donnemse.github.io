@@ -3,7 +3,10 @@ title: 개인정보 처리방침
 app: shotpath
 app_name: Shotpath Golf
 permalink: /shotpath/privacy/
+langs: [ko, en]
 ---
+
+<div lang="ko" markdown="1">
 
 # Shotpath Golf 개인정보 처리방침
 
@@ -36,7 +39,9 @@ Shotpath Golf(이하 "앱")는 개인이 제작한 iOS 앱으로, 사용자가 �
 ## 문의
 nowonjh@gmail.com
 
----
+</div>
+
+<div lang="en" markdown="1">
 
 # Shotpath Golf Privacy Policy
 
@@ -68,3 +73,5 @@ The app shares no data with any third party and connects to no outside service, 
 
 ## Contact
 nowonjh@gmail.com
+
+</div>
