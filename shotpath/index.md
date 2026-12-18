@@ -42,8 +42,8 @@ Tap "Restore Purchases" on the Pro screen to restore Pro bought with the same Ap
 **The tracer doesn't find my ball.**
 You can correct the flight by hand in the editor. If a video isn't analysed well, please email it to us; it helps us improve the app.
 
-**I see "Can't open the original video". (iPhone)**
-A saved shot reopens the original video in Photos. If Photos access is turned off or the original was deleted, it can't be opened. Change the permission in Settings or choose the same video again. The saved tracer and adjustments are kept.
+**I see "Can't open the original video".**
+On Android this can appear after you restore a backup on a new phone, because videos are not in the backup: choose the same video again. On iPhone, a saved shot reopens the original video in Photos. If Photos access is turned off or the original was deleted, it can't be opened. Change the permission in Settings or choose the same video again. The saved tracer and adjustments are kept.
 
 ## Contact
 
@@ -87,8 +87,8 @@ Pro 화면의 '구매 복원'을 누르면 같은 Apple 계정 또는 Google 계
 **궤적이 잘 안 잡혀요.**
 자동으로 찾은 궤적은 편집 화면에서 직접 고칠 수 있습니다. 잘 안 잡히는 영상은 메일로 보내 주시면 개선에 참고하겠습니다.
 
-**'원본 영상을 열 수 없어요'가 떠요. (iPhone)**
-저장한 샷은 사진 앱의 원본 영상을 다시 읽어 엽니다. 사진 접근 권한이 꺼져 있거나 원본을 지웠다면 열 수 없습니다. 설정에서 권한을 바꾸거나 같은 영상을 다시 선택해 주세요. 저장한 트레이서와 조정값은 그대로 남아 있습니다.
+**'원본 영상을 열 수 없어요'가 떠요.**
+Android에서는 새 휴대폰에 백업을 복원한 뒤에 나올 수 있습니다. 영상은 백업에 포함되지 않으므로 같은 영상을 다시 선택해 주세요. iPhone에서는 저장한 샷을 열 때 사진 앱의 원본 영상을 다시 읽습니다. 사진 접근 권한이 꺼져 있거나 원본을 지웠다면 열 수 없습니다. 설정에서 권한을 바꾸거나 같은 영상을 다시 선택해 주세요. 저장한 트레이서와 조정값은 그대로 남아 있습니다.
 
 ## 문의
 
@@ -132,8 +132,8 @@ Shotpath Golf 是一款 iPhone 和 Android 应用，它在你用手机拍摄的�
 **轨迹识别得不准确。**
 自动识别的轨迹可以在编辑页面中手动修改。如果有识别效果不好的视频，欢迎通过邮件发给我们，我们会用来改进 App。
 
-**提示“无法打开原始视频”。（iPhone）**
-保存的击球会重新读取“照片”中的原始视频。如果关闭了照片访问权限或删除了原始视频，就无法打开。请在设置中更改权限，或重新选择同一个视频。已保存的轨迹和调整会保留。
+**提示“无法打开原始视频”。**
+在 Android 上，把备份恢复到新手机后可能会出现此提示，因为备份不包含视频，请重新选择同一个视频。在 iPhone 上，保存的击球会重新读取“照片”中的原始视频。如果关闭了照片访问权限或删除了原始视频，就无法打开。请在设置中更改权限，或重新选择同一个视频。已保存的轨迹和调整会保留。
 
 ## 联系我们
 
@@ -177,8 +177,8 @@ Pro 画面の「購入を復元」をタップすると、同じ Apple アカウ
 **弾道がうまく検出されません。**
 自動で検出した弾道は、編集画面で手動で修正できます。うまく解析できない動画をメールでお送りいただければ、改善の参考にさせていただきます。
 
-**「元の動画を開けません」と表示されます。（iPhone）**
-保存したショットは、写真アプリの元の動画を読み直して開きます。写真へのアクセスがオフになっているか、元の動画が削除されている場合は開けません。設定でアクセスを変更するか、同じ動画をもう一度選んでください。保存したトレーサーと調整はそのまま残ります。
+**「元の動画を開けません」と表示されます。**
+Android では、新しいスマートフォンにバックアップを復元した後に表示されることがあります。動画はバックアップに含まれないため、同じ動画をもう一度選んでください。iPhone では、保存したショットは写真アプリの元の動画を読み直して開きます。写真へのアクセスがオフになっているか、元の動画が削除されている場合は開けません。設定でアクセスを変更するか、同じ動画をもう一度選んでください。保存したトレーサーと調整はそのまま残ります。
 
 ## お問い合わせ
 
