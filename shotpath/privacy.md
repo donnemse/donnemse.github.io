@@ -18,7 +18,7 @@ Shotpath Golf ("the app") is an app for iPhone and Android made by an individual
 ## Data we collect
 None. The app sends none of your data to the developer or to anyone else. There are no accounts, no analytics and no ads. All video analysis runs on your device.
 
-The Android app includes libraries made by Google: MediaPipe and LiteRT, which run the analysis on the device, and the Google Play Billing Library for purchases. The app does not have Android's internet permission, so neither the app nor these libraries can send anything over the network themselves.
+The Android app includes libraries made by Google: MediaPipe and LiteRT, which run the analysis on the device, the Google Play Billing Library for purchases, and the Google Play In-App Review Library for ratings. The app does not have Android's internet permission, so neither the app nor these libraries can send anything over the network themselves.
 
 ## Camera and microphone
 Used only while you film a shot in the app. The microphone records the sound of the strike, which is how the moment of impact is found. The filmed video is saved to Photos (iPhone) or the gallery (Android) and is not sent anywhere. You can use the app with videos you already have without allowing either.
@@ -56,8 +56,11 @@ While the app is on screen, Android tells it whether the screen is being recorde
 ## Purchases
 Payments are handled by Apple through the App Store on iPhone and by Google through Google Play on Android; the app never receives payment or account details. Whether Pro is unlocked is checked only through Apple's StoreKit or Google Play. Promotion codes are redeemed through Apple or Google as well. Their own privacy policies apply to what they process.
 
+## Ratings (Android)
+After you save videos, the app may ask Google Play to show its rating window. Whether to rate is up to you. The rating is handled by Google, and the app is not told whether or how you rated. The app keeps only the number of videos saved and whether it has asked, on your device.
+
 ## Sharing
-The app shares no data with any third party and connects to no outside service, except that it checks purchases through the App Store or the Google Play Store app.
+The app shares no data with any third party and connects to no outside service, except that it checks purchases through the App Store or the Google Play Store app and, on Android, asks the Google Play Store app for the rating window.
 
 ## Changes
 If this policy changes, the new version and its date are posted on this page.
@@ -78,7 +81,7 @@ Shotpath Golf(이하 "앱")는 개인이 제작한 iPhone 및 Android 앱으로,
 ## 수집하는 정보
 앱은 어떠한 개인정보도 수집하지 않으며, 사용자의 데이터를 개발자나 다른 누구에게도 보내지 않습니다. 계정 가입, 분석 도구, 광고가 없습니다. 영상 분석은 모두 기기 안에서 처리합니다.
 
-Android 앱에는 Google이 만든 라이브러리가 들어 있습니다. 기기 안에서 분석을 실행하는 MediaPipe와 LiteRT, 구매를 위한 Google Play 결제 라이브러리입니다. 앱에는 Android의 인터넷 권한이 없으므로, 앱과 이 라이브러리들이 직접 네트워크로 데이터를 보낼 수 없습니다.
+Android 앱에는 Google이 만든 라이브러리가 들어 있습니다. 기기 안에서 분석을 실행하는 MediaPipe와 LiteRT, 구매를 위한 Google Play 결제 라이브러리, 평점을 위한 Google Play 인앱 리뷰 라이브러리입니다. 앱에는 Android의 인터넷 권한이 없으므로, 앱과 이 라이브러리들이 직접 네트워크로 데이터를 보낼 수 없습니다.
 
 ## 카메라와 마이크
 앱에서 샷을 촬영할 때만 사용합니다. 마이크는 공을 치는 소리를 녹음하며, 이 소리로 임팩트 순간을 찾습니다. 촬영한 영상은 사진 앱(iPhone)이나 갤러리(Android)에 저장되고 어디로도 전송되지 않습니다. 이미 가지고 있는 영상을 쓸 때는 두 권한을 허용하지 않아도 됩니다.
@@ -116,8 +119,11 @@ Android 앱에는 Google이 만든 라이브러리가 들어 있습니다. 기�
 ## 인앱 구매
 결제는 iPhone에서는 Apple이 App Store를 통해, Android에서는 Google이 Google Play를 통해 처리하며, 앱은 결제 수단이나 계정 정보를 받지 않습니다. Pro 보유 여부는 Apple의 StoreKit 또는 Google Play로만 확인합니다. 프로모션 코드 입력도 Apple 또는 Google이 처리합니다. 두 회사가 처리하는 정보에는 각 회사의 개인정보 처리방침이 적용됩니다.
 
+## 평점(Android)
+영상을 저장한 뒤 앱이 Google Play에 평점 창을 띄워 달라고 요청할 수 있습니다. 평점을 남길지는 사용자가 정합니다. 평점은 Google이 처리하며, 앱은 평점을 남겼는지, 몇 점을 주었는지 알 수 없습니다. 앱은 저장한 영상의 수와 평점 창을 요청했는지만 기기에 보관합니다.
+
 ## 제3자 제공
-앱은 어떤 제3자에게도 데이터를 제공하지 않으며, 외부 서비스에 접속하지 않습니다. 구매 확인을 위해 App Store 또는 Google Play 스토어 앱을 이용하는 것은 예외입니다.
+앱은 어떤 제3자에게도 데이터를 제공하지 않으며, 외부 서비스에 접속하지 않습니다. 구매 확인을 위해 App Store 또는 Google Play 스토어 앱을 이용하는 것과, Android에서 평점 창을 위해 Google Play 스토어 앱을 이용하는 것은 예외입니다.
 
 ## 변경
 이 방침이 바뀌면 새 내용과 시행일을 이 페이지에 게시합니다.
@@ -138,7 +144,7 @@ Shotpath Golf（以下简称“App”）是由个人开发者制作的 iPhone �
 ## 我们收集的信息
 无。App 不会将你的任何数据发送给开发者或其他任何人。没有账户、分析工具或广告。所有视频分析都在你的设备上进行。
 
-Android 版包含 Google 制作的库：在设备上运行分析的 MediaPipe 和 LiteRT，以及用于购买的 Google Play 结算库。App 没有 Android 的互联网权限，因此 App 和这些库都无法自行通过网络发送任何数据。
+Android 版包含 Google 制作的库：在设备上运行分析的 MediaPipe 和 LiteRT，用于购买的 Google Play 结算库，以及用于评分的 Google Play 应用内评价库。App 没有 Android 的互联网权限，因此 App 和这些库都无法自行通过网络发送任何数据。
 
 ## 相机和麦克风
 仅在你用 App 拍摄击球时使用。麦克风录下击球的声音，App 靠它找到击球瞬间。拍摄的视频保存到“照片”（iPhone）或图库（Android），不会发送到任何地方。使用已有的视频时，无需允许这两项权限。
@@ -176,8 +182,11 @@ App 显示在屏幕上时，Android 会告知 App 屏幕是否正在被录制。
 ## App 内购买
 付款在 iPhone 上由 Apple 通过 App Store 处理，在 Android 上由 Google 通过 Google Play 处理，App 不会收到付款方式或账户信息。是否已解锁 Pro 仅通过 Apple 的 StoreKit 或 Google Play 确认。优惠代码的兑换也由 Apple 或 Google 处理。这两家公司处理的信息适用其各自的隐私政策。
 
+## 评分（Android）
+在你保存视频后，App 可能会请求 Google Play 显示评分窗口。是否评分由你决定。评分由 Google 处理，App 无法得知你是否评分或给了几分。App 只在设备上保存已保存视频的数量以及是否已请求过评分。
+
 ## 向第三方提供
-App 不向任何第三方提供数据，也不连接任何外部服务。通过 App Store 或 Google Play 商店应用确认购买除外。
+App 不向任何第三方提供数据，也不连接任何外部服务。通过 App Store 或 Google Play 商店应用确认购买，以及在 Android 上通过 Google Play 商店应用显示评分窗口除外。
 
 ## 变更
 如果本政策发生变更，新的内容和生效日期将发布在本页面。
@@ -198,7 +207,7 @@ Shotpath Golf（以下「本アプリ」）は個人が開発した iPhone・And
 ## 収集する情報
 ありません。本アプリがユーザーのデータを開発者やその他の第三者に送信することはありません。アカウント、分析ツール、広告はありません。動画の解析はすべてデバイス上で行います。
 
-Android 版には Google が作成したライブラリが含まれています。デバイス上で解析を実行する MediaPipe と LiteRT、購入のための Google Play 請求サービス ライブラリです。本アプリは Android のインターネット権限を持たないため、本アプリもこれらのライブラリも、自らネットワークを通じてデータを送信することはできません。
+Android 版には Google が作成したライブラリが含まれています。デバイス上で解析を実行する MediaPipe と LiteRT、購入のための Google Play 請求サービス ライブラリ、評価のための Google Play アプリ内レビュー ライブラリです。本アプリは Android のインターネット権限を持たないため、本アプリもこれらのライブラリも、自らネットワークを通じてデータを送信することはできません。
 
 ## カメラとマイク
 アプリでショットを撮影するときにのみ使用します。マイクはボールを打つ音を録音し、その音からインパクトの瞬間を見つけます。撮影した動画は写真アプリ（iPhone）またはギャラリー（Android）に保存され、どこにも送信されません。すでにある動画を使う場合は、どちらも許可する必要はありません。
@@ -236,8 +245,11 @@ Android 版には Google が作成したライブラリが含まれています�
 ## アプリ内課金
 支払いは、iPhone では Apple が App Store を通じて、Android では Google が Google Play を通じて処理し、本アプリが支払い方法やアカウント情報を受け取ることはありません。Pro の購入状態は、Apple の StoreKit または Google Play によってのみ確認します。プロモーションコードの利用も Apple または Google が処理します。両社が処理する情報には、それぞれのプライバシーポリシーが適用されます。
 
+## 評価（Android）
+動画を保存した後、本アプリが Google Play に評価画面の表示を依頼することがあります。評価するかどうかは自由です。評価は Google が処理し、本アプリは評価の有無や内容を知ることはできません。本アプリがデバイスに保存するのは、保存した動画の数と、評価画面を依頼したかどうかだけです。
+
 ## 第三者への提供
-本アプリはいかなる第三者にもデータを提供せず、外部サービスにも接続しません。App Store または Google Play ストアアプリを通じた購入の確認は例外です。
+本アプリはいかなる第三者にもデータを提供せず、外部サービスにも接続しません。App Store または Google Play ストアアプリを通じた購入の確認と、Android で Google Play ストアアプリに評価画面の表示を依頼することは例外です。
 
 ## 変更
 本ポリシーを変更した場合は、新しい内容と施行日をこのページに掲載します。
