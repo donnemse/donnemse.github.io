@@ -7,11 +7,12 @@ main { max-width: 46rem; margin: 0 auto; padding: 3rem 1.25rem 1rem; text-align:
 .name { margin: 0; color: var(--red); font-weight: 700; letter-spacing: .02em; }
 h1 { margin: .4rem 0 .8rem; font-size: clamp(1.8rem, 6vw, 2.6rem); line-height: 1.2; text-wrap: balance; }
 .lead { margin: 0 auto; max-width: 34rem; color: var(--muted); text-wrap: pretty; }
-.stores { display: flex; flex-wrap: wrap; gap: .75rem; justify-content: center; margin: 1.75rem 0 2.5rem; }
-.store { min-width: 13rem; padding: .85rem 1.5rem; border-radius: 999px; background: var(--red); color: #fff;
-  font-weight: 600; text-decoration: none; }
-.store:hover { filter: brightness(1.1); }
+.stores { display: flex; flex-wrap: wrap; gap: .75rem; justify-content: center; align-items: center; margin: 1.75rem 0 2.5rem; }
+.store { display: inline-flex; }
 .store[hidden] { display: none; }
+/* Both badges at one height. Google's pictures are cut to the badge: as Google hands
+   them out they have clear space around it, a different amount in each language. */
+.store img { height: 54px; width: auto; }
 .shots { display: flex; gap: 1rem; justify-content: center; }
 .shots img { width: min(46%, 17rem); height: auto; border-radius: 1.25rem; }
 .points { list-style: none; margin: 2.5rem 0 0; padding: 0; display: grid; gap: 1.25rem;
