@@ -32,8 +32,9 @@ The texts are the page's front matter; the store addresses are the app's, set th
   <h1>{{ page.headline }}</h1>
   <p class="lead">{{ page.lead }}</p>
   <div class="stores">
-    <a class="store" data-store="ios" href="https://apps.apple.com/app/id{{ page.app_store_id }}">{{ page.app_store }}</a>
-    <a class="store" data-store="android" href="https://play.google.com/store/apps/details?id={{ page.play_id }}">{{ page.google_play }}</a>
+    {% comment %} The stores' own badges, in the page's language (assets/badges, from Apple's and Google's marketing pages). {% endcomment %}
+    <a class="store" data-store="ios" href="https://apps.apple.com/app/id{{ page.app_store_id }}"><img src="{{ '/assets/badges/appstore-' | append: page.lang | append: '.svg' | relative_url }}" height="54" alt="{{ page.app_store }}"></a>
+    <a class="store" data-store="android" href="https://play.google.com/store/apps/details?id={{ page.play_id }}"><img src="{{ '/assets/badges/play-' | append: page.lang | append: '.png' | relative_url }}" height="54" alt="{{ page.google_play }}"></a>
   </div>
   <div class="shots">
     <img src="{{ '/assets/' | append: page.app | append: '/' | append: page.lang | append: '-1.jpg' | relative_url }}" width="598" height="1300" alt="{{ page.shot_1 }}">
