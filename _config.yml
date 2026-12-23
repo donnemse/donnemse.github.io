@@ -1,6 +1,8 @@
 title: donnemse apps
 description: 개인이 만드는 iOS 앱의 지원 페이지와 개인정보 처리방침
 lang: ko
+# For the absolute addresses a link's preview and a search engine need (the download pages).
+url: https://donnemse.github.io
 email: nowonjh@gmail.com
 # Every page of an app sets `app` (folder) and `app_name`; the layout links its pages.
 defaults:

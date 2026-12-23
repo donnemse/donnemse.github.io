@@ -1,0 +1,71 @@
+<!doctype html>
+{% comment %}
+An app's download page in one language, at /<app>/app/<lang>/: the address given out to
+people (a message, a profile, the stores' website field). One page per language, unlike
+the support and privacy pages, so that a link's preview and a search result are in the
+reader's language. /<app>/app/ sends a browser to its language's page (app-redirect.html).
+The texts are the page's front matter; the store addresses are the app's, set there too.
+{% endcomment %}
+{% assign codes = "en,ko,zh-hans,ja" | split: "," %}
+{% assign base = '/' | append: page.app | append: '/app/' %}
+{% assign legal = page.lang | replace: 'zh-hans', 'zh-Hans' %}
+<html lang="{{ legal }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title }}</title>
+<meta name="description" content="{{ page.lead }}">
+<meta name="apple-itunes-app" content="app-id={{ page.app_store_id }}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{ page.title }}">
+<meta property="og:description" content="{{ page.lead }}">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+<meta property="og:image" content="{{ '/assets/' | append: page.app | append: '/' | append: page.lang | append: '-1.jpg' | absolute_url }}">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+{% for code in codes %}<link rel="alternate" hreflang="{{ code | replace: 'zh-hans', 'zh-Hans' }}" href="{{ base | append: code | append: '/' | absolute_url }}">
+{% endfor %}<link rel="alternate" hreflang="x-default" href="{{ base | absolute_url }}">
+<link rel="stylesheet" href="{{ '/assets/app.css' | relative_url }}">
+</head>
+<body>
+<main>
+  <p class="name">{{ page.app_name }}</p>
+  <h1>{{ page.headline }}</h1>
+  <p class="lead">{{ page.lead }}</p>
+  <div class="stores">
+    <a class="store" data-store="ios" href="https://apps.apple.com/app/id{{ page.app_store_id }}">{{ page.app_store }}</a>
+    <a class="store" data-store="android" href="https://play.google.com/store/apps/details?id={{ page.play_id }}">{{ page.google_play }}</a>
+  </div>
+  <div class="shots">
+    <img src="{{ '/assets/' | append: page.app | append: '/' | append: page.lang | append: '-1.jpg' | relative_url }}" width="598" height="1300" alt="{{ page.shot_1 }}">
+    <img src="{{ '/assets/' | append: page.app | append: '/' | append: page.lang | append: '-2.jpg' | relative_url }}" width="598" height="1300" alt="{{ page.shot_2 }}" loading="lazy">
+  </div>
+  <ul class="points">
+    {% for point in page.points %}<li><strong>{{ point.title }}</strong><span>{{ point.text }}</span></li>
+    {% endfor %}
+  </ul>
+  <p class="tip">{{ page.tip }}</p>
+</main>
+<footer>
+  <nav>
+    <a href="{{ '/' | append: page.app | append: '/?lang=' | append: legal | relative_url }}">{{ page.support }}</a>
+    <a href="{{ '/' | append: page.app | append: '/privacy/?lang=' | append: legal | relative_url }}">{{ page.privacy }}</a>
+    <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+  </nav>
+  <nav class="langs" aria-label="Language">
+    {% for code in codes %}<a href="{{ base | append: code | append: '/' | relative_url }}" lang="{{ code | replace: 'zh-hans', 'zh-Hans' }}"{% if code == page.lang %} aria-current="page"{% endif %}>{% case code %}{% when 'ko' %}한국어{% when 'en' %}English{% when 'zh-hans' %}简体中文{% when 'ja' %}日本語{% endcase %}</a>
+    {% endfor %}
+  </nav>
+</footer>
+<script>
+// A phone is shown its own store's button only; a computer both. Without this script both show.
+(function () {
+  var ua = navigator.userAgent, other = /Android/.test(ua) ? 'ios' : /iPhone|iPad|iPod/.test(ua) ? 'android' : null;
+  if (other) document.querySelector('[data-store="' + other + '"]').hidden = true;
+  // A language chosen here is the one /app/ sends this browser to next time.
+  document.querySelectorAll('.langs a').forEach(function (a) {
+    a.addEventListener('click', function () { try { localStorage.setItem('lang', a.lang); } catch (e) {} });
+  });
+})();
+</script>
+</body>
+</html>

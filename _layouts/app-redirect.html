@@ -1,0 +1,44 @@
+<!doctype html>
+{% comment %}
+/<app>/app/: sends the browser to the download page in its language (app.html). Order: the
+language last chosen on this browser (the same `lang` the support and privacy pages keep),
+the browser's languages, then English. Without the script, the links below.
+{% endcomment %}
+{% assign base = '/' | append: page.app | append: '/app/' %}
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.app_name }}</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="{{ '/assets/app.css' | relative_url }}">
+<script>
+(function () {
+  var pages = { 'en': 'en', 'ko': 'ko', 'zh-hans': 'zh-hans', 'ja': 'ja' };
+  function match(tag) {
+    tag = (tag || '').toLowerCase();
+    if (pages[tag]) return pages[tag];
+    // 简体中文 under any of its tags; other Chinese is shown English, as in the app.
+    if (/^zh\b/.test(tag)) return /hans|-cn|-sg/.test(tag) || tag === 'zh' ? 'zh-hans' : null;
+    return pages[tag.split('-')[0]] || null;
+  }
+  var stored = null;
+  try { stored = localStorage.getItem('lang'); } catch (e) {}
+  var wanted = [stored].concat(navigator.languages || [navigator.language]), page = null;
+  for (var i = 0; i < wanted.length && !page; i++) page = match(wanted[i]);
+  location.replace('{{ base | relative_url }}' + (page || 'en') + '/' + location.search);
+})();
+</script>
+</head>
+<body>
+<main>
+  <p class="name">{{ page.app_name }}</p>
+  <nav class="langs" aria-label="Language">
+    <a href="{{ base | append: 'en/' | relative_url }}" lang="en">English</a>
+    <a href="{{ base | append: 'ko/' | relative_url }}" lang="ko">한국어</a>
+    <a href="{{ base | append: 'zh-hans/' | relative_url }}" lang="zh-Hans">简体中文</a>
+    <a href="{{ base | append: 'ja/' | relative_url }}" lang="ja">日本語</a>
+  </nav>
+</main>
+</body>
+</html>
