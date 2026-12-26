@@ -1,0 +1,5 @@
+{% comment %} The app's icon for a browser tab and a home screen, when the app has one (assets/<app>/icon-48.png, icon-180.png). {% endcomment %}
+{% assign icon = '/assets/' | append: page.app | append: '/icon-48.png' %}
+{% assign has_icon = site.static_files | where: 'path', icon | first %}
+{% if has_icon %}<link rel="icon" type="image/png" sizes="48x48" href="{{ icon | relative_url }}">
+<link rel="apple-touch-icon" href="{{ '/assets/' | append: page.app | append: '/icon-180.png' | relative_url }}">{% endif %}

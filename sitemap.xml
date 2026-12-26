@@ -1,0 +1,21 @@
+---
+layout: null
+permalink: /sitemap.xml
+---
+<?xml version="1.0" encoding="UTF-8"?>
+{% comment %}
+Every page meant to be found: the download pages (each with its other languages), the
+support and privacy pages, the list of apps. Not /<app>/app/, which only sends a browser on.
+{% endcomment %}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+{% assign codes = "en,ko,zh-hans,ja" | split: "," %}
+{% for p in site.pages %}{% if p.layout == 'app' %}{% assign base = '/' | append: p.app | append: '/app/' %}
+<url>
+  <loc>{{ p.url | absolute_url }}</loc>
+  {% for code in codes %}<xhtml:link rel="alternate" hreflang="{{ code | replace: 'zh-hans', 'zh-Hans' }}" href="{{ base | append: code | append: '/' | absolute_url }}"/>
+  {% endfor %}<xhtml:link rel="alternate" hreflang="x-default" href="{{ base | absolute_url }}"/>
+</url>{% elsif p.layout == 'default' and p.url != page.url %}
+<url>
+  <loc>{{ p.url | absolute_url }}</loc>
+</url>{% endif %}{% endfor %}
+</urlset>
