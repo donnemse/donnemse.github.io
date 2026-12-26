@@ -9,6 +9,7 @@ app_store_id: 6835720996
 play_id: io.github.donnemse.shotpath
 title: "Shotpath 샷패스: 골프 샷 트레이서"
 headline: "골프 스윙 영상에 샷 트레이서를"
+description: "샷패스(Shotpath)는 골프 스윙 영상에 공의 궤적을 자동으로 그려 주는 샷 트레이서 앱입니다. 무료로 횟수 제한 없이 저장할 수 있고, 분석은 모두 휴대폰 안에서 합니다. iPhone과 Android."
 lead: "스윙 영상을 고르면 AI가 공을 찾아 궤적을 그려요. 모든 분석은 휴대폰 안에서 하고, 영상은 폰 밖으로 나가지 않습니다."
 app_store: "App Store에서 받기"
 google_play: "Google Play에서 받기"
