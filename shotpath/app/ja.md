@@ -4,6 +4,7 @@ permalink: /shotpath/app/ja/
 lang: ja
 app: shotpath
 app_name: Shotpath
+local_name: "ショットパス"
 app_store_id: 6835720996
 play_id: io.github.donnemse.shotpath
 title: "Shotpath ショットパス: ゴルフ弾道トレーサー"

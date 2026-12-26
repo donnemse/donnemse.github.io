@@ -20,15 +20,44 @@ The texts are the page's front matter; the store addresses are the app's, set th
 <meta property="og:title" content="{{ page.title }}">
 <meta property="og:description" content="{{ page.lead }}">
 <meta property="og:url" content="{{ page.url | absolute_url }}">
-<meta property="og:image" content="{{ '/assets/' | append: page.app | append: '/' | append: page.lang | append: '-1.jpg' | absolute_url }}">
+{% comment %} The picture a message or a feed shows for the link: 1200x630, made by tools/make_share_images.py. {% endcomment %}
+{% assign share = '/assets/' | append: page.app | append: '/og-' | append: page.lang | append: '.jpg' | absolute_url %}
+<meta property="og:site_name" content="{{ page.app_name }}">
+<meta property="og:locale" content="{% case page.lang %}{% when 'ko' %}ko_KR{% when 'ja' %}ja_JP{% when 'zh-hans' %}zh_CN{% else %}en_US{% endcase %}">
+<meta property="og:image" content="{{ share }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{ page.headline }}">
+<meta name="twitter:card" content="summary_large_image">
+{% include icons.html %}
 <link rel="canonical" href="{{ page.url | absolute_url }}">
 {% for code in codes %}<link rel="alternate" hreflang="{{ code | replace: 'zh-hans', 'zh-Hans' }}" href="{{ base | append: code | append: '/' | absolute_url }}">
 {% endfor %}<link rel="alternate" hreflang="x-default" href="{{ base | absolute_url }}">
 <link rel="stylesheet" href="{{ '/assets/app.css' | relative_url }}">
+{% comment %} What the page is about, for a search engine: the app, its stores, and the name it goes by in this language. {% endcomment %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": {{ page.app_name | jsonify }},{% if page.local_name %}
+  "alternateName": {{ page.local_name | jsonify }},{% endif %}
+  "description": {{ page.lead | jsonify }},
+  "url": {{ page.url | absolute_url | jsonify }},
+  "image": {{ share | jsonify }},
+  "inLanguage": {{ legal | jsonify }},
+  "operatingSystem": "iOS, Android",
+  "applicationCategory": "SportsApplication",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "installUrl": [
+    "https://apps.apple.com/app/id{{ page.app_store_id }}",
+    "https://play.google.com/store/apps/details?id={{ page.play_id }}"
+  ]
+}
+</script>
 </head>
 <body>
 <main>
-  <p class="name">{{ page.app_name }}</p>
+  <p class="name">{{ page.app_name }}{% if page.local_name %} {{ page.local_name }}{% endif %}</p>
   <h1>{{ page.headline }}</h1>
   <p class="lead">{{ page.lead }}</p>
   <div class="stores">

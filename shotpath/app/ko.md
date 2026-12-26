@@ -4,6 +4,7 @@ permalink: /shotpath/app/ko/
 lang: ko
 app: shotpath
 app_name: Shotpath
+local_name: "샷패스"
 app_store_id: 6835720996
 play_id: io.github.donnemse.shotpath
 title: "Shotpath 샷패스: 골프 샷 트레이서"

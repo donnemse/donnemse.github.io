@@ -4,8 +4,10 @@ Support pages and privacy policies for my apps, served by GitHub Pages at https:
 
 Each app has a folder with `index.md` (support URL `/<app>/`) and `privacy.md` (privacy policy URL `/<app>/privacy/`). Both set `app` and `app_name` in their front matter; the layout builds the navigation and the contact footer from them and from `email` in `_config.yml`.
 
-An app may also have a download page, the address given out to people: `/<app>/app/` sends a browser to the page in its language, `/<app>/app/<lang>/` (`<app>/app/<lang>.md`, layout `app`, the texts in the front matter; pictures in `assets/<app>/<lang>-1.jpg` and `-2.jpg`). One page per language there, so that a link's preview and a search result are in the reader's language.
+An app may also have a download page, the address given out to people: `/<app>/app/` sends a browser to the page in its language, `/<app>/app/<lang>/` (`<app>/app/<lang>.md`, layout `app`, the texts in the front matter; pictures in `assets/<app>/<lang>-1.jpg` and `-2.jpg`, the link preview's picture in `og-<lang>.jpg` and the icons in `icon-48.png` and `icon-180.png`, made by `tools/make_share_images.py`). A language's own name for the app (`local_name`, 샷패스) is shown beside the name and given to search engines. One page per language there, so that a link's preview and a search result are in the reader's language.
 
 To add an app: copy a folder, change `app`/`app_name` and the text, and add a row to `index.md`.
 
 URLs given to App Store Connect must keep working. Don't rename a folder of a released app.
+
+`sitemap.xml` lists the pages meant to be found, and `robots.txt` points at it. The `google….html` and `naver….html` files prove ownership to the search consoles: don't delete them.
