@@ -8,6 +8,7 @@ app_store_id: 6835720996
 play_id: io.github.donnemse.shotpath
 title: "Shotpath: Golf Shot Tracer"
 headline: "A shot tracer on every golf swing video"
+description: "Shotpath is a golf shot tracer app that automatically draws the ball's flight on your swing videos. Free to trace and save without limits, all on your phone. For iPhone and Android."
 lead: "Pick a swing video and AI finds the ball and draws its flight. Everything happens on your phone, and your videos never leave it."
 app_store: "Download on the App Store"
 google_play: "Get it on Google Play"

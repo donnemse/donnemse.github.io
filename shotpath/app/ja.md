@@ -9,6 +9,7 @@ app_store_id: 6835720996
 play_id: io.github.donnemse.shotpath
 title: "Shotpath ショットパス: ゴルフ弾道トレーサー"
 headline: "スイング動画にショットトレーサーを"
+description: "Shotpath（ショットパス）は、ゴルフのスイング動画にボールの弾道を自動で描くショットトレーサーアプリです。回数制限なく無料で保存でき、分析はすべてスマホの中で行います。iPhone・Android対応。"
 lead: "スイング動画を選ぶと、AIがボールを見つけて弾道を描きます。分析はすべてスマホの中で行い、動画がスマホの外に出ることはありません。"
 app_store: "App Storeでダウンロード"
 google_play: "Google Playで手に入れよう"

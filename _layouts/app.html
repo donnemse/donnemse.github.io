@@ -14,11 +14,13 @@ The texts are the page's front matter; the store addresses are the app's, set th
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ page.title }}</title>
-<meta name="description" content="{{ page.lead }}">
+{% comment %} A search result's lines and a link preview's: the app named and said what it is, where the page's own lead leaves that to the heading above it. {% endcomment %}
+{% assign about = page.description | default: page.lead %}
+<meta name="description" content="{{ about }}">
 <meta name="apple-itunes-app" content="app-id={{ page.app_store_id }}">
 <meta property="og:type" content="website">
 <meta property="og:title" content="{{ page.title }}">
-<meta property="og:description" content="{{ page.lead }}">
+<meta property="og:description" content="{{ about }}">
 <meta property="og:url" content="{{ page.url | absolute_url }}">
 {% comment %} The picture a message or a feed shows for the link: 1200x630, made by tools/make_share_images.py. {% endcomment %}
 {% assign share = '/assets/' | append: page.app | append: '/og-' | append: page.lang | append: '.jpg' | absolute_url %}
@@ -41,7 +43,7 @@ The texts are the page's front matter; the store addresses are the app's, set th
   "@type": "MobileApplication",
   "name": {{ page.app_name | jsonify }},{% if page.local_name %}
   "alternateName": {{ page.local_name | jsonify }},{% endif %}
-  "description": {{ page.lead | jsonify }},
+  "description": {{ about | jsonify }},
   "url": {{ page.url | absolute_url | jsonify }},
   "image": {{ share | jsonify }},
   "inLanguage": {{ legal | jsonify }},

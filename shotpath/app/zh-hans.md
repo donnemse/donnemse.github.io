@@ -8,6 +8,7 @@ app_store_id: 6835720996
 play_id: io.github.donnemse.shotpath
 title: "Shotpath: 高尔夫球轨迹追踪"
 headline: "为每段挥杆视频画上击球轨迹"
+description: "Shotpath 是一款高尔夫击球轨迹追踪应用，自动在挥杆视频上画出球的弹道。可免费不限次数保存，所有分析都在手机上完成。支持 iPhone 和 Android。"
 lead: "选择一段挥杆视频，AI 会找到球并画出弹道。所有分析都在手机上完成，视频不会离开你的手机。"
 app_store: "在 App Store 下载"
 google_play: "在 Google Play 下载"
