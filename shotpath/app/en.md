@@ -90,6 +90,8 @@ faq:
       a: "Yes. Tracing, adjusting and saving are free, with no limit on shots. Free saves are 1080p with a small watermark. Pro removes the watermark and adds original quality up to 4K, more styles, the shot data card, AI club path and AI smooth slow motion."
     - q: "Do my videos get uploaded?"
       a: "No. All the analysis happens on your phone and your videos never leave it. There's no sign-up either."
+    - q: "Does it work on Android?"
+      a: "Yes. Shotpath is on the App Store for iPhone and on Google Play for Android."
     - q: "How should I film it?"
       a: "From behind the golfer, facing the target. Filmed face-on or from the side, the app can mistake the ball or the golfer and the flight may be off."
     - q: "What if the tracer is a little off?"
