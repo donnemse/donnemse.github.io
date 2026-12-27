@@ -1,0 +1,5 @@
+{% comment %} A list of points with a tick each; an item is a text, or a text with `pro` for what only Pro has. {% endcomment %}
+<ul class="checks">
+  {% for item in include.items %}<li>{% if item.text %}{{ item.text }}{% if item.pro %} <span class="pro">PRO</span>{% endif %}{% else %}{{ item }}{% endif %}</li>
+  {% endfor %}
+</ul>
