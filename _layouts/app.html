@@ -15,6 +15,8 @@ what is free and what Pro adds, the buttons again, and questions.
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+{% comment %} Lets a search result show the page's picture large; whether it shows one is the search engine's choice. {% endcomment %}
+<meta name="robots" content="max-image-preview:large">
 <title>{{ page.title }}</title>
 {% comment %} A search result's lines and a link preview's: the app named and said what it is, where the page's own lead leaves that to the heading above it. {% endcomment %}
 {% assign about = page.description | default: page.hero.lead %}

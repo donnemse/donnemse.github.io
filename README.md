@@ -6,6 +6,8 @@ Each app has a folder with `index.md` (support URL `/<app>/`) and `privacy.md` (
 
 An app may also have a download page, the address given out to people: `/<app>/app/` sends a browser to the page in its language, `/<app>/app/<lang>/` (`<app>/app/<lang>.md`, layout `app`, the texts in the front matter; the store pictures in `assets/<app>/<lang>-1.jpg` and `-2.jpg` and the phone alone cut from each in `<lang>-phone-1.jpg` and `-phone-2.jpg`, which the page shows (`sips -c 1082 506 --cropOffset 192 46`, then `-Z 900`), the slow motion comparison in `slow-motion.mp4` with its still `slow-motion.jpg`, the link preview's picture in `og-<lang>.jpg` and the icons in `icon-48.png` and `icon-180.png`, made by `tools/make_share_images.py`). `description` is what a search result and a link's preview say under the title (the page's `hero.lead` when it is left out). A language's own name for the app (`local_name`, 샷패스) is shown beside the name and given to search engines. One page per language there, so that a link's preview and a search result are in the reader's language.
 
+The site's own icon, on the pages of no app (the home page), is the icon of the app `icon_app` in `_config.yml` names: a search engine shows one icon for the whole site, the home page's.
+
 To add an app: copy a folder, change `app`/`app_name` and the text, and add a row to `index.md`.
 
 URLs given to App Store Connect must keep working. Don't rename a folder of a released app.
