@@ -25,6 +25,9 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outli
 h1, h2 { margin: 0; text-wrap: balance; letter-spacing: -.02em; }
 /* Korean breaks between words, not inside them. */
 :lang(ko) { word-break: keep-all; }
+/* Japanese and Chinese have no spaces to break at: evening the lines out moves the break
+   into a word or before a particle. Filled line by line, the break falls before the red part. */
+:lang(ja) h1, :lang(ja) h2, :lang(zh) h1, :lang(zh) h2 { text-wrap: wrap; }
 h1 { font-size: clamp(2.2rem, 6vw, 3.6rem); line-height: 1.12; font-weight: 700; }
 h2 { font-size: clamp(1.8rem, 4.5vw, 2.8rem); line-height: 1.16; font-weight: 700; }
 /* The red part of a heading stays on one line where it fits. */
