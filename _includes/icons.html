@@ -1,5 +1,6 @@
-{% comment %} The app's icon for a browser tab and a home screen, when the app has one (assets/<app>/icon-48.png, icon-180.png). {% endcomment %}
-{% assign icon = '/assets/' | append: page.app | append: '/icon-48.png' %}
+{% comment %} The app's icon for a browser tab and a home screen, when the app has one (assets/<app>/icon-48.png, icon-180.png). A page of no app (the home page) takes the site's (`icon_app`). {% endcomment %}
+{% assign icon_app = page.app | default: site.icon_app %}
+{% assign icon = '/assets/' | append: icon_app | append: '/icon-48.png' %}
 {% assign has_icon = site.static_files | where: 'path', icon | first %}
 {% if has_icon %}<link rel="icon" type="image/png" sizes="48x48" href="{{ icon | relative_url }}">
-<link rel="apple-touch-icon" href="{{ '/assets/' | append: page.app | append: '/icon-180.png' | relative_url }}">{% endif %}
+<link rel="apple-touch-icon" href="{{ '/assets/' | append: icon_app | append: '/icon-180.png' | relative_url }}">{% endif %}

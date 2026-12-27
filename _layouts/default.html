@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{% if page.title %}{{ page.title }} · {% endif %}{{ page.app_name | default: site.title }}</title>
 <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
-{% if page.app %}{% include icons.html %}{% endif %}
+{% include icons.html %}
 </head>
 <body>
 <header>

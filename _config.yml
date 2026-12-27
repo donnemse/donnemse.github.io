@@ -4,6 +4,9 @@ lang: ko
 # For the absolute addresses a link's preview and a search engine need (the download pages).
 url: https://donnemse.github.io
 email: nowonjh@gmail.com
+# The app whose icon is the site's. A search engine shows one icon for the whole site, the
+# one its home page names, whichever page the result is.
+icon_app: shotpath
 # Every page of an app sets `app` (folder) and `app_name`; the layout links its pages.
 defaults:
   - scope: { path: "" }
