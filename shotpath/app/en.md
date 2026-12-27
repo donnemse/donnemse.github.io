@@ -47,10 +47,9 @@ slow:
   title: "Choppy slow motion, <span class=\"hl\">made smooth by AI.</span>"
   lead: "Slow a swing down and it stutters. Shotpath's AI fills in the frames in between, so even a slow swing looks smooth."
   items:
-    - text: "AI creates the frames in between"
+    - text: "AI creates the frames in between, smooth down to 1/8 speed"
       pro: true
-    - "Slowed sound stays low and steady"
-    - "Sound and picture stay in sync when you send it in a chat"
+    - "Slows just the moment around impact"
     - "On supported devices (iPhone needs iOS 26 or later)"
   standard: "Standard"
   smooth: "Smooth"
