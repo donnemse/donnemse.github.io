@@ -51,7 +51,8 @@ slow:
       pro: true
     - "Slowed sound plays lower, without wavering"
     - "Slow-motion videos stay in sync after you send them by messenger"
-    - "On iPhone it needs iOS 26 or later on a supported iPhone"
+    - "Needs a supported device; on iPhone, iOS 26 or later"
+  note: "Saved on an iPhone at 1/8 speed. Left: a 20 fps video, standard slow motion. Right: a 60 fps video, smooth slow motion. On Android, 1/4 and 1/8 come with smooth slow motion only."
   standard: "Standard"
   smooth: "Smooth"
   alt: "A swing slowed to one eighth: standard slow motion on the left moves in steps, smooth slow motion on the right moves evenly"

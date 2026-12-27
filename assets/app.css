@@ -61,10 +61,12 @@ p { margin: 0; }
 .pro { display: inline-block; margin-left: .2rem; padding: 0 .45rem; border-radius: 1rem; background: var(--accent-soft); color: var(--accent); font-size: .7rem; font-weight: 700; letter-spacing: .06em; vertical-align: middle; }
 
 /* The two slow motions in one video, a name over each half. */
-.compare { position: relative; width: min(100%, 27rem); }
+.compare { margin: 0; width: min(100%, 27rem); }
+.compare div { position: relative; }
 .compare video { display: block; width: 100%; height: auto; border-radius: 1.25rem; border: 1px solid var(--line); background: var(--bg); }
 .compare span { position: absolute; top: .6rem; left: .6rem; padding: .1rem .7rem; border-radius: 1rem; background: rgba(18, 20, 18, .8); color: #fff; font-size: .8rem; font-weight: 600; }
 .compare span.on { left: calc(50% + .6rem); background: var(--accent); }
+.compare figcaption { margin-top: .7rem; color: var(--muted); font-size: .8rem; line-height: 1.5; }
 
 .promise { display: grid; grid-template-columns: 1fr; gap: .8rem; width: min(100%, 22rem); }
 .promise div { background: var(--tint); border: 1px solid var(--line); border-radius: 1rem; padding: 1.1rem 1.3rem; display: flex; align-items: baseline; gap: .9rem; }

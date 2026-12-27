@@ -125,10 +125,13 @@ what is free and what Pro adds, the buttons again, and questions.
     <div class="col">
       <div class="media">
         {% comment %} The app's two slow motions side by side, an eighth of the speed, saved on an iPhone: on the left a 20 fps copy of the video with its frames repeated, on the right the 60 fps video with the pictures made between its frames. {% endcomment %}
-        <div class="compare">
-          <video src="{{ assets | append: 'slow-motion.mp4' | relative_url }}" poster="{{ assets | append: 'slow-motion.jpg' | relative_url }}" width="724" height="564" autoplay muted loop playsinline preload="metadata" aria-label="{{ page.slow.alt }}"></video>
-          <span>{{ page.slow.standard }}</span><span class="on">{{ page.slow.smooth }}</span>
-        </div>
+        <figure class="compare">
+          <div>
+            <video src="{{ assets | append: 'slow-motion.mp4' | relative_url }}" poster="{{ assets | append: 'slow-motion.jpg' | relative_url }}" width="724" height="564" autoplay muted loop playsinline controls preload="metadata" aria-label="{{ page.slow.alt }}"></video>
+            <span>{{ page.slow.standard }}</span><span class="on">{{ page.slow.smooth }}</span>
+          </div>
+          <figcaption>{{ page.slow.note }}</figcaption>
+        </figure>
       </div>
       <div class="text">
         <h2>{{ page.slow.title }}</h2>
@@ -216,12 +219,16 @@ what is free and what Pro adds, the buttons again, and questions.
   var ua = navigator.userAgent, android = /Android/.test(ua), ios = /iPhone|iPad|iPod/.test(ua);
   var other = android ? 'ios' : ios ? 'android' : null;
   if (other) document.querySelectorAll('[data-store="' + other + '"]').forEach(function (a) { a.hidden = true; });
-  // Safari on an iPhone shows Apple's banner; where it cannot be told, the bar shows.
-  var safari = ios && /Safari\//.test(ua) && !/CriOS|FxiOS|EdgiOS|OPiOS|GSA\//.test(ua);
+  // Safari on an iPhone shows Apple's banner. Its own name ends with "Version/… Mobile/… Safari/…";
+  // another browser or an app's own (Chrome, the NAVER app) has no Version or adds its name after. Those get the bar.
+  var safari = ios && /Version\/[\d.]+ (Mobile\/\w+ )?Safari\/[\d.]+$/.test(ua);
   if (android || (ios && !safari)) {
     if (ios) document.getElementById('bar-link').href = {{ ios | jsonify }};
     document.getElementById('bar').hidden = false;
   }
+  // The comparison plays by itself, except for a reader who asked for less motion: its controls start it.
+  var video = document.querySelector('.compare video');
+  if (video && window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) { video.removeAttribute('autoplay'); video.pause(); }
   // A language chosen here is the one /app/ sends this browser to next time.
   document.querySelectorAll('.langs a').forEach(function (a) {
     a.addEventListener('click', function () { try { localStorage.setItem('lang', a.lang); } catch (e) {} });
