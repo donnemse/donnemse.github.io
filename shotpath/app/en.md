@@ -21,23 +21,20 @@ nav:
   plans: "Free and Pro"
   faq: "FAQ"
 hero:
-  title: "Film your swing.<br><span class=\"hl\">AI traces the shot.</span>"
-  lead: "Pick a swing video and AI finds the ball and draws its flight. The shot tracer from golf broadcasts, now on your own videos."
+  title: "Your shot,<br><span class=\"hl\">like on TV.</span>"
+  lead: "One swing video is all it takes. AI finds the ball and draws the shot tracer you know from golf broadcasts, right on your own video."
   avail: "Free to start · No sign-up · iPhone · Android"
 how:
   title: "Pick a video. <span class=\"hl\">That's it.</span>"
-  lead: "A tee shot on the course or a bucket at the range. Draw or slice? Now you can see it."
+  lead: "That shot you just hit: draw or slice? Now you can see it."
   items:
     - "Pick from your gallery, or film in the app"
-    - "AI finds the ball and draws its flight"
-    - "Save it and share with friends or your coach"
-    - "Works best filmed from behind the golfer, facing the target"
+    - "On the course or at the range"
+    - "Save it and share it in your group chat or on social"
 adjust:
-  title: "Tweak it <span class=\"hl\">until it's right.</span>"
-  lead: "Move the start, the apex and the landing by hand. Then pick a style you like."
+  title: "Your colors, <span class=\"hl\">your style.</span>"
+  lead: "Pick a tracer style and make the video yours. If the line is off, just drag it into place."
   items:
-    - "Move the start, apex and landing by hand"
-    - "Classic style is free"
     - text: "20 more styles, any color, tail effects"
       pro: true
     - text: "AI club path shows where the club head went"
@@ -56,7 +53,7 @@ slow:
   alt: "A swing slowed to one eighth: standard slow motion on the left moves in steps, smooth slow motion on the right moves evenly"
 local:
   title: "Your videos <span class=\"hl\">stay on your phone.</span>"
-  lead: "All the analysis happens on your phone. No uploads, no sign-up, and no limit on how many shots you trace."
+  lead: "All the analysis happens on your phone. Your videos are never uploaded anywhere."
   cards:
     - big: "No"
       text: "video uploads"
@@ -85,7 +82,7 @@ plans:
       - "AI club path"
       - "AI smooth slow motion"
 band:
-  title: "Trace your<br><span class=\"hl\">next shot.</span>"
+  title: "The swing videos in your gallery?<br><span class=\"hl\">Trace them now.</span>"
 faq:
   title: "Questions"
   items:
@@ -93,8 +90,6 @@ faq:
       a: "Yes. Tracing, adjusting and saving are free, with no limit on shots. Free saves are 1080p with a small watermark. Pro removes the watermark and adds original quality up to 4K, more styles, the shot data card, AI club path and AI smooth slow motion."
     - q: "Do my videos get uploaded?"
       a: "No. All the analysis happens on your phone and your videos never leave it. There's no sign-up either."
-    - q: "Does it work on Android?"
-      a: "Yes. Shotpath is on the App Store for iPhone and on Google Play for Android."
     - q: "How should I film it?"
       a: "From behind the golfer, facing the target. Filmed face-on or from the side, the app can mistake the ball or the golfer and the flight may be off."
     - q: "What if the tracer is a little off?"
