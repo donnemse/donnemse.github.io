@@ -1,0 +1,34 @@
+# Shotpath (샷패스, ショットパス)
+
+> Shotpath: Golf Shot Tracer is an app for iPhone and Android that finds the golf ball in a swing video filmed on a phone and draws its flight on the video, like the shot tracer in a golf broadcast. All analysis runs on the phone; videos are not uploaded and no account is needed.
+
+- Platforms: iPhone (iOS 17 or later), Android (13 or later)
+- Languages: English, Korean, Simplified Chinese, Japanese
+- Free: AI ball flight tracing, adjusting by hand and saving, with no limit on shots; 1080p with a small watermark
+- Pro (yearly subscription or one-time lifetime purchase): no watermark, original quality up to 4K, 20 more tracer styles, shot data card, AI club path, AI smooth slow motion on supported devices (iPhone needs iOS 26 or later)
+- Works best with videos filmed from behind the golfer, facing the target
+- It is a video tool, not a launch monitor: on the shot data card ball speed is measured from the video, and carry, total, launch angle, spin and apex height are entered by the user
+
+## Download
+
+- [App Store](https://apps.apple.com/app/id6835720996)
+- [Google Play](https://play.google.com/store/apps/details?id=io.github.donnemse.shotpath)
+
+## About the app
+
+- [English](https://donnemse.github.io/shotpath/app/en/)
+- [한국어](https://donnemse.github.io/shotpath/app/ko/)
+- [简体中文](https://donnemse.github.io/shotpath/app/zh-hans/)
+- [日本語](https://donnemse.github.io/shotpath/app/ja/)
+
+## How to add a shot tracer to a golf video
+
+- [English](https://donnemse.github.io/shotpath/guide/en/)
+- [한국어](https://donnemse.github.io/shotpath/guide/ko/)
+- [简体中文](https://donnemse.github.io/shotpath/guide/zh-hans/)
+- [日本語](https://donnemse.github.io/shotpath/guide/ja/)
+
+## Support
+
+- [Support and FAQ](https://donnemse.github.io/shotpath/)
+- [Privacy policy](https://donnemse.github.io/shotpath/privacy/)

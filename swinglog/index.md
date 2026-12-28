@@ -2,6 +2,7 @@
 title: 지원
 app: swinglog
 app_name: 스윙로그
+description: "스크린골프 연습장 결과 화면을 읽어 샷 데이터를 기록하는 iOS 앱 스윙로그의 지원 페이지. 이용권, 구독 해지, 환불, 인식 문제 해결."
 ---
 
 

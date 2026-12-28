@@ -1,0 +1,64 @@
+<!doctype html>
+{% comment %}
+An article for someone who looks for how to do what the app does, at /<app>/guide/<lang>/:
+one page per language, the text in Markdown. The app's names and stores are read from its
+download page in the same language (app.html).
+{% endcomment %}
+{% assign base = '/' | append: page.app | append: '/guide/' %}
+{% assign app_url = '/' | append: page.app | append: '/app/' | append: page.lang | append: '/' %}
+{% assign app = site.pages | where: 'url', app_url | first %}
+{% assign legal = page.lang | replace: 'zh-hans', 'zh-Hans' %}
+{% assign share = '/assets/' | append: page.app | append: '/og-' | append: page.lang | append: '.jpg' | absolute_url %}
+<html lang="{{ legal }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="max-image-preview:large">
+<title>{{ page.title }} | {{ app.app_name }}</title>
+<meta name="description" content="{{ page.description }}">
+<meta property="og:type" content="article">
+<meta property="og:title" content="{{ page.title }}">
+<meta property="og:description" content="{{ page.description }}">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+<meta property="og:image" content="{{ share }}">
+<meta name="twitter:card" content="summary_large_image">
+{% include icons.html %}
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+{% assign english = base | append: 'en/' %}{% include alternates.html base=base x_default=english %}
+<link rel="stylesheet" href="{{ '/assets/app.css' | relative_url }}">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": {{ page.title | jsonify }},
+  "description": {{ page.description | jsonify }},
+  "image": {{ share | jsonify }},
+  "inLanguage": {{ legal | jsonify }},
+  "mainEntityOfPage": {{ page.url | absolute_url | jsonify }},
+  "about": { "@id": {{ app_url | append: '#app' | absolute_url | jsonify }} }
+}
+</script>
+</head>
+<body>
+<div class="top">
+  <div class="col">
+    <a class="brand" href="{{ app_url | relative_url }}"><img src="{{ '/assets/' | append: page.app | append: '/icon-180.png' | relative_url }}" width="32" height="32" alt="">{{ app.app_name }}{% if app.local_name %} {{ app.local_name }}{% endif %}</a>
+  </div>
+</div>
+<main class="article">
+{{ content }}
+{% include stores.html of=app %}
+</main>
+<footer>
+  <div class="col">
+    <nav>
+      <a href="{{ app_url | relative_url }}">{{ app.title }}</a>
+      <a href="{{ '/' | append: page.app | append: '/?lang=' | append: legal | relative_url }}">{{ app.support }}</a>
+    </nav>
+    <nav class="langs" aria-label="Language">
+      {% include language-links.html base=base current=page.lang %}
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

@@ -4,17 +4,17 @@ permalink: /sitemap.xml
 ---
 <?xml version="1.0" encoding="UTF-8"?>
 {% comment %}
-Every page meant to be found: the download pages (each with its other languages), the
+Every page meant to be found: the download pages and the guides (each with its other languages), the
 support and privacy pages, the list of apps. Not /<app>/app/, which only sends a browser on,
 nor a file that is no page (this one, a stylesheet GitHub Pages adds): a page's address ends in a slash.
 {% endcomment %}
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 {% assign codes = "en,ko,zh-hans,ja" | split: "," %}
-{% for p in site.pages %}{% if p.layout == 'app' %}{% assign base = '/' | append: p.app | append: '/app/' %}
+{% for p in site.pages %}{% if p.layout == 'app' or p.layout == 'guide' %}{% assign base = '/' | append: p.app | append: '/' | append: p.layout | append: '/' %}{% assign other = base %}{% if p.layout == 'guide' %}{% assign other = base | append: 'en/' %}{% endif %}
 <url>
   <loc>{{ p.url | absolute_url }}</loc>
   {% for code in codes %}<xhtml:link rel="alternate" hreflang="{{ code | replace: 'zh-hans', 'zh-Hans' }}" href="{{ base | append: code | append: '/' | absolute_url }}"/>
-  {% endfor %}<xhtml:link rel="alternate" hreflang="x-default" href="{{ base | absolute_url }}"/>
+  {% endfor %}<xhtml:link rel="alternate" hreflang="x-default" href="{{ other | absolute_url }}"/>
 </url>{% else %}{% assign last = p.url | slice: -1 %}{% if p.layout == 'default' and last == '/' %}
 <url>
   <loc>{{ p.url | absolute_url }}</loc>

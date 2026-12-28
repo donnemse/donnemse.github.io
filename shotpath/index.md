@@ -4,6 +4,7 @@ app: shotpath
 app_name: Shotpath Golf
 lang: en
 langs: [en, ko, zh-Hans, ja]
+description: "Support for Shotpath, the golf shot tracer app for iPhone and Android: what is free, Pro and subscriptions, refunds, restoring purchases and fixing a tracer."
 ---
 
 <div lang="en" markdown="1">

@@ -7,7 +7,7 @@ app_name: Shotpath
 local_name: "샷패스"
 app_store_id: 6835720996
 play_id: io.github.donnemse.shotpath
-title: "Shotpath 샷패스: 골프 샷 트레이서"
+title: "샷패스(Shotpath): 골프 샷 트레이서 앱, 스윙 영상에 공 궤적 그리기"
 headline: "골프 스윙 영상에 샷 트레이서를"
 description: "샷패스(Shotpath)는 골프 스윙 영상에 공의 궤적을 자동으로 그려 주는 샷 트레이서 앱입니다. 무료로 횟수 제한 없이 저장할 수 있고, 분석은 모두 휴대폰 안에서 합니다. iPhone과 Android."
 app_store: "App Store에서 받기"
@@ -22,10 +22,12 @@ nav:
   plans: "무료와 Pro"
   faq: "자주 묻는 질문"
 hero:
+  kind: "골프 샷 트레이서 앱"
   title: "내 샷도<br><span class=\"hl\">중계 화면처럼.</span>"
   lead: "스윙 영상 하나면 돼요. AI가 공을 찾아, TV 중계에서 보던 그 샷 트레이서를 내 영상에 그려 줘요."
   avail: "무료로 시작 · 가입 없이 바로 · iPhone · Android"
 how:
+  guide: "촬영 방법과 궤적 넣는 방법 자세히 보기"
   title: "영상만 고르면 <span class=\"hl\">끝.</span>"
   lead: "방금 친 그 샷, 드로우였는지 슬라이스였는지 이제 눈으로 확인하세요."
   items:
@@ -87,12 +89,14 @@ band:
 faq:
   title: "자주 묻는 질문"
   items:
+    - q: "샷 트레이서가 뭔가요?"
+      a: "골프공이 날아간 길을 영상 위에 선으로 그린 거예요. 골프 중계에서 티샷을 따라 그려지는 그 선이에요. 샷패스는 휴대폰으로 찍은 영상에서 공을 찾아 이 선을 자동으로 그려 줘요."
     - q: "정말 무료인가요?"
       a: "네. 궤적 분석, 조정, 저장까지 횟수 제한 없이 무료예요. 무료로 저장한 영상은 1080p이고 작은 워터마크가 들어가요. Pro에서는 워터마크가 없어지고, 4K까지의 원본 화질과 더 많은 스타일, 샷 데이터 카드, AI 클럽 궤적, AI 부드러운 슬로모션을 쓸 수 있어요."
     - q: "영상이 서버로 올라가나요?"
       a: "아니요. 분석은 전부 폰 안에서 하고, 영상은 폰 밖으로 나가지 않아요. 가입도 필요 없어요."
     - q: "Android에서도 되나요?"
-      a: "네. iPhone은 App Store, Android는 Google Play에서 받을 수 있어요."
+      a: "네. Android 13 이상이면 Google Play에서, iPhone은 iOS 17 이상이면 App Store에서 받을 수 있어요."
     - q: "어떻게 찍어야 잘 되나요?"
       a: "골퍼 뒤에서 목표 방향을 향해 찍어 주세요. 정면이나 옆에서 찍으면 공과 골퍼를 잘못 찾아서 궤적이 어긋날 수 있어요."
     - q: "궤적이 조금 안 맞으면요?"

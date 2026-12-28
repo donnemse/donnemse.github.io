@@ -3,6 +3,7 @@ title: 개인정보 처리방침
 app: swinglog
 app_name: 스윙로그
 permalink: /swinglog/privacy/
+description: "스크린골프 샷 기록 앱 스윙로그의 개인정보 처리방침."
 ---
 
 

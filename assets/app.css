@@ -126,3 +126,17 @@ footer a[aria-current] { color: var(--ink); text-decoration: none; font-weight: 
 /* /<app>/app/ (app-redirect.html), seen only where its script does not run: the name and the languages. */
 main > .name { margin: 0; padding: 3rem 1.25rem 1rem; text-align: center; color: var(--accent); font-weight: 700; }
 main > .langs { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; justify-content: center; color: var(--muted); }
+
+/* What the app is, in small letters over the heading's own line. */
+h1 .kind { display: block; margin-bottom: .8rem; font-size: 1.05rem; line-height: 1.4; font-weight: 700; letter-spacing: 0; color: var(--accent); }
+.more { font-weight: 600; }
+
+/* The guides (_layouts/guide.html): one column of text. */
+.article { max-width: 44rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+.article h1 { font-size: clamp(1.9rem, 5vw, 2.6rem); line-height: 1.2; margin-bottom: 1.5rem; }
+.article h2 { font-size: 1.45rem; line-height: 1.3; margin: 2.6rem 0 .9rem; }
+.article p, .article ul, .article ol { margin: 0 0 1rem; }
+.article ul, .article ol { padding-left: 1.4rem; }
+.article li { margin-bottom: .45rem; }
+.article a { color: var(--accent); }
+.article .stores { margin-top: 2rem; }
