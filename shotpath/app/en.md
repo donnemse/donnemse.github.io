@@ -6,7 +6,7 @@ app: shotpath
 app_name: Shotpath
 app_store_id: 6835720996
 play_id: io.github.donnemse.shotpath
-title: "Shotpath: Golf Shot Tracer"
+title: "Shotpath: Golf Shot Tracer App for iPhone and Android"
 headline: "A shot tracer on every golf swing video"
 description: "Shotpath is a golf shot tracer app that automatically draws the ball's flight on your swing videos. Free to trace and save without limits, all on your phone. For iPhone and Android."
 app_store: "Download on the App Store"
@@ -21,10 +21,12 @@ nav:
   plans: "Free and Pro"
   faq: "FAQ"
 hero:
+  kind: "Golf shot tracer app"
   title: "Your shot,<br><span class=\"hl\">like on TV.</span>"
   lead: "One swing video is all it takes. AI finds the ball and draws the shot tracer you know from golf broadcasts, right on your own video."
   avail: "Free to start · No sign-up · iPhone · Android"
 how:
+  guide: "How to film and add a tracer, step by step"
   title: "Pick a video. <span class=\"hl\">That's it.</span>"
   lead: "That shot you just hit: draw or slice? Now you can see it."
   items:
@@ -86,12 +88,14 @@ band:
 faq:
   title: "Questions"
   items:
+    - q: "What is a shot tracer?"
+      a: "It's a line drawn over a video along the path of the golf ball, like the one on tee shots in golf broadcasts. Shotpath finds the ball in a video filmed on your phone and draws that line for you."
     - q: "Is it really free?"
       a: "Yes. Tracing, adjusting and saving are free, with no limit on shots. Free saves are 1080p with a small watermark. Pro removes the watermark and adds original quality up to 4K, more styles, the shot data card, AI club path and AI smooth slow motion."
     - q: "Do my videos get uploaded?"
       a: "No. All the analysis happens on your phone and your videos never leave it. There's no sign-up either."
     - q: "Does it work on Android?"
-      a: "Yes. Shotpath is on the App Store for iPhone and on Google Play for Android."
+      a: "Yes. Shotpath is on Google Play for Android 13 or later, and on the App Store for iPhone with iOS 17 or later."
     - q: "How should I film it?"
       a: "From behind the golfer, facing the target. Filmed face-on or from the side, the app can mistake the ball or the golfer and the flight may be off."
     - q: "What if the tracer is a little off?"

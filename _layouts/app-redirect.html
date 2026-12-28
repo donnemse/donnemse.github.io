@@ -2,7 +2,8 @@
 {% comment %}
 /<app>/app/: sends the browser to the download page in its language (app.html). Order: the
 language last chosen on this browser (the same `lang` the support and privacy pages keep),
-the browser's languages, then English. Without the script, the links below.
+the browser's languages, then English. Without the script, the links below. Not `noindex`:
+it is the page for every other language (x-default) and the address the Play listing links to.
 {% endcomment %}
 {% assign base = '/' | append: page.app | append: '/app/' %}
 <html lang="en">
@@ -10,7 +11,7 @@ the browser's languages, then English. Without the script, the links below.
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ page.app_name }}</title>
-<meta name="robots" content="noindex">
+{% include alternates.html base=base x_default=base %}
 <link rel="stylesheet" href="{{ '/assets/app.css' | relative_url }}">
 <script>
 (function () {
@@ -34,10 +35,7 @@ the browser's languages, then English. Without the script, the links below.
 <main>
   <p class="name">{{ page.app_name }}</p>
   <nav class="langs" aria-label="Language">
-    <a href="{{ base | append: 'en/' | relative_url }}" lang="en">English</a>
-    <a href="{{ base | append: 'ko/' | relative_url }}" lang="ko">한국어</a>
-    <a href="{{ base | append: 'zh-hans/' | relative_url }}" lang="zh-Hans">简体中文</a>
-    <a href="{{ base | append: 'ja/' | relative_url }}" lang="ja">日本語</a>
+    {% include language-links.html base=base %}
   </nav>
 </main>
 </body>

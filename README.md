@@ -8,8 +8,12 @@ An app may also have a download page, the address given out to people: `/<app>/a
 
 The site's own icon, on the pages of no app (the home page), is the icon of the app `icon_app` in `_config.yml` names: a search engine shows one icon for the whole site, the home page's.
 
-To add an app: copy a folder, change `app`/`app_name` and the text, and add a row to `index.md`.
+An app may have a guide too, an article for people who look for how to do what the app does: `/<app>/guide/<lang>/` (`<app>/guide/<lang>.md`, layout `guide`, the text in Markdown). It takes the app's names and stores from the download page in its language.
+
+`llms.txt` says what the app is and where its pages are, for an AI assistant that reads it. Its facts (platforms, what is free) are the download pages': change both together.
+
+To add an app: copy a folder, change `app`/`app_name` and the text, and add a section to `index.md`.
 
 URLs given to App Store Connect must keep working. Don't rename a folder of a released app.
 
-`sitemap.xml` lists the pages meant to be found, and `robots.txt` points at it. The `google….html` and `naver….html` files prove ownership to the search consoles: don't delete them.
+`sitemap.xml` lists the pages meant to be found, and `robots.txt` points at it. The `google….html` and `naver….html` files prove ownership to the search consoles: don't delete them. The file named by 32 hex digits is the site's IndexNow key: with it Bing, Naver and others can be told of a changed page (`https://api.indexnow.org/indexnow?url=<page>&key=<key>`).

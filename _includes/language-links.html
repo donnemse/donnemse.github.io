@@ -1,0 +1,3 @@
+{% comment %} Links to the page in each language. `base` is the folder that holds one page per language, `current` the language being read. {% endcomment %}
+{% assign link_codes = "en,ko,zh-hans,ja" | split: "," %}{% for code in link_codes %}<a href="{{ include.base | append: code | append: '/' | relative_url }}" lang="{{ code | replace: 'zh-hans', 'zh-Hans' }}" hreflang="{{ code | replace: 'zh-hans', 'zh-Hans' }}"{% if code == include.current %} aria-current="page"{% endif %}>{% case code %}{% when 'ko' %}한국어{% when 'en' %}English{% when 'zh-hans' %}简体中文{% when 'ja' %}日本語{% endcase %}</a>
+{% endfor %}

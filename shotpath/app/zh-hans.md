@@ -6,7 +6,7 @@ app: shotpath
 app_name: Shotpath
 app_store_id: 6835720996
 play_id: io.github.donnemse.shotpath
-title: "Shotpath: 高尔夫球轨迹追踪"
+title: "Shotpath: 高尔夫球轨迹追踪 App，为挥杆视频画出击球轨迹"
 headline: "为每段挥杆视频画上击球轨迹"
 description: "Shotpath 是一款高尔夫击球轨迹追踪应用，自动在挥杆视频上画出球的弹道。可免费不限次数保存，所有分析都在手机上完成。支持 iPhone 和 Android。"
 app_store: "在 App Store 下载"
@@ -21,10 +21,12 @@ nav:
   plans: "免费与 Pro"
   faq: "常见问题"
 hero:
+  kind: "高尔夫击球轨迹 App"
   title: "你的击球，<br><span class=\"hl\">也像转播一样。</span>"
   lead: "只要一段挥杆视频。AI 找到球，把高尔夫转播里的击球轨迹画在你自己的视频上。"
   avail: "免费开始 · 无需注册 · iPhone · Android"
 how:
+  guide: "查看拍摄方法和加轨迹的详细步骤"
   title: "选好视频<span class=\"hl\">就行。</span>"
   lead: "刚才那一杆是小左曲还是右曲？现在可以亲眼确认。"
   items:
@@ -83,12 +85,14 @@ band:
 faq:
   title: "常见问题"
   items:
+    - q: "什么是击球轨迹？"
+      a: "就是沿着高尔夫球的飞行路线画在视频上的一条线，高尔夫转播中开球时看到的就是它。Shotpath 会在手机拍的视频中找到球，自动画出这条线。"
     - q: "真的免费吗？"
       a: "是的。轨迹分析、轨迹调整和视频保存都免费，次数不限。免费保存为 1080p，带小水印。Pro 去除水印，并提供最高 4K 的原画质、更多样式、击球数据卡片、AI 球杆轨迹和 AI 流畅慢动作。"
     - q: "视频会上传到服务器吗？"
       a: "不会。分析全部在手机上完成，视频不会离开手机，也不用注册。"
     - q: "Android 可以用吗？"
-      a: "可以。iPhone 版在 App Store，Android 版在 Google Play。"
+      a: "可以。Android 13 或更高版本可在 Google Play 下载，iPhone 需 iOS 17 或更高版本，可在 App Store 下载。"
     - q: "怎样拍效果最好？"
       a: "在球手身后朝目标方向拍摄。从正面或侧面拍摄时，可能会认错球和球手，轨迹会有偏差。"
     - q: "轨迹有点不准怎么办？"

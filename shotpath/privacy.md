@@ -5,6 +5,7 @@ app_name: Shotpath Golf
 permalink: /shotpath/privacy/
 lang: en
 langs: [en, ko, zh-Hans, ja]
+description: "Privacy policy of Shotpath, the golf shot tracer app. Videos are analysed on your phone and are never sent to a server."
 ---
 
 <div lang="en" markdown="1">

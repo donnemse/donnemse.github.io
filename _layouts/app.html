@@ -8,8 +8,8 @@ The texts are the page's front matter; the store addresses are the app's, set th
 A light page: a heading with the stores' buttons, then rows of a picture beside a text,
 what is free and what Pro adds, the buttons again, and questions.
 {% endcomment %}
-{% assign codes = "en,ko,zh-hans,ja" | split: "," %}
 {% assign base = '/' | append: page.app | append: '/app/' %}
+{% assign guide = '/' | append: page.app | append: '/guide/' | append: page.lang | append: '/' %}
 {% assign legal = page.lang | replace: 'zh-hans', 'zh-Hans' %}
 <html lang="{{ legal }}">
 <head>
@@ -37,26 +37,38 @@ what is free and what Pro adds, the buttons again, and questions.
 <meta name="twitter:card" content="summary_large_image">
 {% include icons.html %}
 <link rel="canonical" href="{{ page.url | absolute_url }}">
-{% for code in codes %}<link rel="alternate" hreflang="{{ code | replace: 'zh-hans', 'zh-Hans' }}" href="{{ base | append: code | append: '/' | absolute_url }}">
-{% endfor %}<link rel="alternate" hreflang="x-default" href="{{ base | absolute_url }}">
+{% include alternates.html base=base x_default=base %}
 <link rel="stylesheet" href="{{ '/assets/app.css' | relative_url }}">
 {% comment %} What the page is about, for a search engine: the app, its stores, and the name it goes by in this language. {% endcomment %}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
+  "@id": {{ page.url | append: '#app' | absolute_url | jsonify }},
   "name": {{ page.app_name | jsonify }},{% if page.local_name %}
   "alternateName": {{ page.local_name | jsonify }},{% endif %}
   "description": {{ about | jsonify }},
   "url": {{ page.url | absolute_url | jsonify }},
   "image": {{ share | jsonify }},
   "inLanguage": {{ legal | jsonify }},
-  "operatingSystem": "iOS, Android",
+  "operatingSystem": "iOS 17 or later, Android 13 or later",
   "applicationCategory": "SportsApplication",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
   "installUrl": [
     "https://apps.apple.com/app/id{{ page.app_store_id }}",
     "https://play.google.com/store/apps/details?id={{ page.play_id }}"
+  ]
+}
+</script>
+{% comment %} The questions at the foot of the page, the same texts. {% endcomment %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": {{ legal | jsonify }},
+  "mainEntity": [
+    {% for item in page.faq.items %}{ "@type": "Question", "name": {{ item.q | jsonify }}, "acceptedAnswer": { "@type": "Answer", "text": {{ item.a | jsonify }} } }{% unless forloop.last %},{% endunless %}
+    {% endfor %}
   ]
 }
 </script>
@@ -66,11 +78,7 @@ what is free and what Pro adds, the buttons again, and questions.
 {% assign android = 'https://play.google.com/store/apps/details?id=' | append: page.play_id %}
 {% assign assets = '/assets/' | append: page.app | append: '/' %}
 {% assign icon = assets | append: 'icon-180.png' | relative_url %}
-{% comment %} The stores' own badges, in the page's language (assets/badges, from Apple's and Google's marketing pages). {% endcomment %}
-{% capture stores %}<div class="stores">
-  <a class="store" data-store="ios" href="{{ ios }}"><img src="{{ '/assets/badges/appstore-' | append: page.lang | append: '.svg' | relative_url }}" height="54" alt="{{ page.app_store }}"></a>
-  <a class="store" data-store="android" href="{{ android }}"><img src="{{ '/assets/badges/play-' | append: page.lang | append: '.png' | relative_url }}" height="54" alt="{{ page.google_play }}"></a>
-</div>{% endcapture %}
+{% capture stores %}{% include stores.html of=page %}{% endcapture %}
 {% comment %} The two pictures of the app: the phone alone, cut from the store pictures (<lang>-1.jpg, <lang>-2.jpg). {% endcomment %}
 {% assign phone_1 = assets | append: page.lang | append: '-phone-1.jpg' | relative_url %}
 {% assign phone_2 = assets | append: page.lang | append: '-phone-2.jpg' | relative_url %}
@@ -89,7 +97,7 @@ what is free and what Pro adds, the buttons again, and questions.
   <section class="hero">
     <div class="col">
       <div class="text">
-        <h1>{{ page.hero.title }}</h1>
+        <h1><span class="kind">{{ page.hero.kind }}</span>{{ page.hero.title }}</h1>
         <p class="lead">{{ page.hero.lead }}</p>
         {{ stores }}
         <p class="avail">{{ page.hero.avail }}</p>
@@ -108,6 +116,7 @@ what is free and what Pro adds, the buttons again, and questions.
         <h2>{{ page.how.title }}</h2>
         <p class="lead">{{ page.how.lead }}</p>
         {% include checks.html items=page.how.items %}
+        <p><a class="more" href="{{ guide | relative_url }}">{{ page.how.guide }}</a></p>
       </div>
     </div>
   </section>
@@ -203,8 +212,7 @@ what is free and what Pro adds, the buttons again, and questions.
       <a href="mailto:{{ site.email }}">{{ site.email }}</a>
     </nav>
     <nav class="langs" aria-label="Language">
-      {% for code in codes %}<a href="{{ base | append: code | append: '/' | relative_url }}" lang="{{ code | replace: 'zh-hans', 'zh-Hans' }}"{% if code == page.lang %} aria-current="page"{% endif %}>{% case code %}{% when 'ko' %}한국어{% when 'en' %}English{% when 'zh-hans' %}简体中文{% when 'ja' %}日本語{% endcase %}</a>
-      {% endfor %}
+      {% include language-links.html base=base current=page.lang %}
     </nav>
   </div>
 </footer>
